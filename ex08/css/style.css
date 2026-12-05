@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 22px;
+  background: #eaf0f6;
+  color: #222222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.portal {
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  max-width: 1000px;
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.sidebar {
+  padding: 18px 14px;
+  background: #f2f7fc;
+}
+
+.sidebar h2 {
+  margin: 0 0 12px;
+  color: #777777;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.sidebar a {
+  display: block;
+  margin: 0 0 10px;
+  color: #1668c1;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.sidebar a:hover,
+.sidebar a:focus-visible {
+  text-decoration: underline;
+}
+
+main {
+  min-width: 0;
+  padding: 0 18px 22px;
+}
+
+.portal-header {
+  padding: 16px 0 10px;
+  border-bottom: 3px solid #1668c1;
+}
+
+.portal-header h1 {
+  margin: 0;
+  color: #1668c1;
+  font-size: 24px;
+}
+
+.chuyen-muc {
+  scroll-margin-top: 12px;
+}
+
+.chuyen-muc > h2 {
+  margin: 18px 0 12px;
+  padding: 7px 12px;
+  background: #1668c1;
+  border-radius: 3px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.bai-viet {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  min-height: 104px;
+  padding: 8px 0 12px;
+  border-bottom: 1px dotted #d4dfeb;
+}
+
+.bai-viet > div {
+  min-width: 0;
+}
+
+.bai-viet h3 {
+  margin: 0 0 5px;
+  color: #1668c1;
+  font-size: 14px;
+}
+
+.bai-viet p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.bai-viet img {
+  flex: 0 0 140px;
+  width: 140px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+
+.neo-du-lich {
+  display: block;
+  scroll-margin-top: 12px;
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 0;
+  }
+
+  .portal {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    padding: 12px;
+  }
+
+  .sidebar h2 {
+    flex-basis: 100%;
+    margin-bottom: 0;
+  }
+
+  .sidebar a {
+    margin: 0;
+  }
+
+  main {
+    padding: 0 12px 18px;
+  }
+
+  .bai-viet img {
+    flex-basis: 100px;
+    width: 100px;
+    height: 78px;
+  }
+}
