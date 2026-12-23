@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <form class="the-dk" id="form-dang-ky" novalidate>
+      <header class="dau-bieu-mau">
+        <h1>Đăng ký tài khoản</h1>
+        <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <div class="truong">
+        <label for="ho-ten">Họ và tên</label>
+        <input
+          class="o-nhap"
+          id="ho-ten"
+          name="ho-ten"
+          type="text"
+          autocomplete="name"
+          value="Nguyễn Văn An"
+          aria-describedby="loi-ho-ten"
+        >
+        <div class="bao-loi" id="loi-ho-ten"></div>
+      </div>
+
+      <div class="truong">
+        <label for="email">Email</label>
+        <input
+          class="o-nhap"
+          id="email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          value="an.nv@"
+          aria-describedby="loi-email"
+        >
+        <div class="bao-loi" id="loi-email"></div>
+      </div>
+
+      <div class="truong">
+        <label for="mat-khau">Mật khẩu</label>
+        <input
+          class="o-nhap"
+          id="mat-khau"
+          name="mat-khau"
+          type="password"
+          autocomplete="new-password"
+          value="123"
+          aria-describedby="loi-mat-khau"
+        >
+        <div class="bao-loi" id="loi-mat-khau"></div>
+      </div>
+
+      <div class="truong">
+        <label for="xac-nhan-mat-khau">Xác nhận mật khẩu</label>
+        <input
+          class="o-nhap"
+          id="xac-nhan-mat-khau"
+          name="xac-nhan-mat-khau"
+          type="password"
+          autocomplete="new-password"
+          value="123"
+          aria-describedby="loi-xac-nhan"
+        >
+        <div class="bao-loi" id="loi-xac-nhan"></div>
+      </div>
+
+      <button class="nut-dang-ky" type="submit">Đăng ký</button>
+      <p class="thong-bao" id="thong-bao" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

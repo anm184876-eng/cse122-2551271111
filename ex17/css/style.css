@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  place-items: start center;
+  margin: 0;
+  padding: 24px 12px;
+  background: #fff7ed;
+  color: #334155;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.the-dk {
+  width: min(560px, 100%);
+  padding: 20px;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 24px rgba(124, 45, 18, 0.08);
+}
+
+.dau-bieu-mau {
+  margin-bottom: 16px;
+}
+
+.dau-bieu-mau h1 {
+  margin: 0 0 3px;
+  color: #c2410c;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.dau-bieu-mau p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.truong {
+  margin-bottom: 11px;
+}
+
+.truong label {
+  display: block;
+  margin-bottom: 4px;
+  color: #334155;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.o-nhap {
+  display: block;
+  width: 100%;
+  height: 38px;
+  padding: 0 10px;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #111827;
+  font: inherit;
+  font-size: 13px;
+}
+
+.o-nhap:focus {
+  outline: 2px solid rgba(194, 65, 12, 0.15);
+  outline-offset: 1px;
+}
+
+.o-nhap.loi {
+  border-color: #dc2626;
+  background: #fef2f2;
+}
+
+.o-nhap.ok {
+  border-color: #16a34a;
+  background: #ffffff;
+}
+
+.bao-loi {
+  min-height: 16px;
+  padding-top: 3px;
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.bao-loi.loi {
+  color: #dc2626;
+}
+
+.bao-loi.ok {
+  color: #16a34a;
+}
+
+.nut-dang-ky {
+  display: block;
+  width: 100%;
+  min-height: 38px;
+  margin-top: 2px;
+  border: 0;
+  border-radius: 8px;
+  background: #c2410c;
+  color: #ffffff;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.nut-dang-ky:hover {
+  background: #9a3412;
+}
+
+.nut-dang-ky:focus-visible {
+  outline: 3px solid rgba(194, 65, 12, 0.35);
+  outline-offset: 2px;
+}
+
+.thong-bao {
+  margin: 8px 0 0;
+  color: #16a34a;
+  font-size: 12px;
+  text-align: center;
+}
+
+.thong-bao:empty {
+  display: none;
+}
+
+@media (max-width: 420px) {
+  .the-dk {
+    padding: 16px;
+  }
+}
