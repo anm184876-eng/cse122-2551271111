@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-anh">
+    <div class="khung-hinh">
+      <img
+        id="anh-thu-nghiem"
+        src="images/hoahong.gif"
+        alt="Hoa hồng"
+      >
+    </div>
+    <p class="dong-chu">Special For You</p>
+
+    <nav class="thanh-nut" aria-label="Hiệu ứng ảnh">
+      <button type="button" data-effect="gray">Gray</button>
+      <button type="button" data-effect="xray">Xray</button>
+      <button type="button" data-effect="invert">Invert</button>
+      <button type="button" data-effect="flip-h">FlipH</button>
+      <button type="button" data-effect="flip-v">FlipV</button>
+      <button type="button" data-effect="glow">Glow</button>
+      <button type="button" data-effect="shadow">Shadow</button>
+      <button type="button" data-effect="bold-shadow">Bold Shadow</button>
+      <button type="button" data-effect="drop-shadow">DropShadow</button>
+      <button type="button" data-effect="blur">Blur</button>
+      <button type="button" data-effect="wave">Wave</button>
+      <button type="button" data-effect="mask">Mask</button>
+      <button type="button" data-effect="alpha">Alpha</button>
+    </nav>
+
+    <svg class="bo-loc-svg" aria-hidden="true" width="0" height="0">
+      <filter id="song">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.015 0.08"
+          numOctaves="2"
+          seed="8"
+          result="noise"
+        />
+        <feDisplacementMap
+          in="SourceGraphic"
+          in2="noise"
+          scale="18"
+          xChannelSelector="R"
+          yChannelSelector="G"
+        />
+      </filter>
+      <clipPath id="khuc-mat-na" clipPathUnits="objectBoundingBox">
+        <circle cx="0.5" cy="0.5" r="0.38"/>
+      </clipPath>
+    </svg>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

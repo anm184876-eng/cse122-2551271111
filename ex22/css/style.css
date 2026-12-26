@@ -1,0 +1,147 @@
+:root,
+:root[data-theme="dark"] {
+  --nen: #0f172a;
+  --chu: #f1f5f9;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+  --nen-gat: #3b82f6;
+  --vien-gat: #93c5fd;
+  --nen-chan-trang: #111827;
+}
+
+:root[data-theme="light"] {
+  --nen: #ffffff;
+  --chu: #1f2937;
+  --the: #e2e8f0;
+  --vien: #94a3b8;
+  --nhan: #2563eb;
+  --nen-gat: #d1d5db;
+  --vien-gat: #94a3b8;
+  --nen-chan-trang: #f1f5f9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--nen);
+  color: var(--chu);
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  transition: background 350ms ease, color 350ms ease;
+}
+
+.the-chu-de {
+  width: min(720px, 100%);
+  min-height: 340px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--nen-chan-trang);
+  transition: background 350ms ease;
+}
+
+.thanh-dau {
+  display: flex;
+  height: 54px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  border-bottom: 1px solid var(--vien);
+  background: var(--the);
+  transition: background 350ms ease, border-color 350ms ease;
+}
+
+.thanh-dau h1 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+.cong-gat {
+  position: relative;
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: 2px solid var(--vien-gat);
+  border-radius: 999px;
+  background: var(--nen-gat);
+  cursor: pointer;
+  transition: background 350ms ease, border-color 350ms ease, transform 350ms ease;
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 3px;
+}
+
+.vien-truot {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  transition: transform 350ms ease;
+}
+
+:root[data-theme="dark"] .vien-truot {
+  transform: translateX(32px);
+}
+
+.noi-dung {
+  padding: 10px 16px 12px;
+}
+
+.the-thong-tin {
+  min-height: 56px;
+  margin: 0 0 10px;
+  padding: 12px 14px 10px;
+  border: 1px solid var(--vien);
+  border-radius: 10px;
+  background: var(--the);
+  transition: background 350ms ease, border-color 350ms ease;
+}
+
+.the-thong-tin h2 {
+  margin: 0 0 6px;
+  color: var(--nhan);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.the-thong-tin p {
+  margin: 0;
+  color: var(--chu);
+  font-size: 11px;
+  line-height: 1.45;
+  transition: color 350ms ease;
+}
+
+.the-thong-tin code {
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.chan-trang {
+  min-height: 24px;
+  margin: 0;
+  padding: 5px 16px;
+  color: #94a3b8;
+  font-size: 10px;
+  transition: color 350ms ease;
+}
+
+@media (max-width: 460px) {
+  .the-chu-de {
+    min-height: 100vh;
+  }
+
+  .noi-dung {
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+}

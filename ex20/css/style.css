@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  place-items: start center;
+  margin: 0;
+  padding: 24px 16px;
+  background: #080d13;
+  color: #f8fafc;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.khung-anh {
+  width: min(520px, 100%);
+  overflow: hidden;
+  border-radius: 8px;
+  background: #111827;
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.28);
+  text-align: center;
+}
+
+.khung-hinh {
+  height: 176px;
+  overflow: hidden;
+  border: 2px solid #4b5563;
+  background: #1f2937;
+}
+
+.khung-hinh img {
+  display: block;
+  width: 160px;
+  max-width: 70%;
+  height: 132px;
+  margin: 12px auto 0;
+  object-fit: cover;
+  transition: filter 220ms ease, transform 220ms ease, opacity 220ms ease, clip-path 220ms ease;
+}
+
+.dong-chu {
+  margin: -1px 0 12px;
+  color: #facc15;
+  font-size: 20px;
+  font-style: italic;
+  text-shadow: 1px 1px 3px #000000;
+}
+
+.thanh-nut {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 10px 10px;
+  border-top: 1px solid #273447;
+  background: #1b2330;
+}
+
+.thanh-nut button {
+  min-height: 28px;
+  padding: 4px 10px;
+  border: 1px solid #304050;
+  border-radius: 4px;
+  background: #334155;
+  color: #e5e7eb;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.thanh-nut button:hover,
+.thanh-nut button.active {
+  background: #2563eb;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.bo-loc-svg {
+  position: absolute;
+  pointer-events: none;
+}
+
+.gray {
+  filter: grayscale(1);
+}
+
+.xray {
+  filter: invert(1) grayscale(1);
+  mix-blend-mode: screen;
+}
+
+.invert {
+  filter: invert(1);
+}
+
+.flip-h {
+  transform: scaleX(-1);
+}
+
+.flip-v {
+  transform: scaleY(-1);
+}
+
+.glow {
+  filter: drop-shadow(0 0 10px #fde047);
+}
+
+.shadow {
+  filter: drop-shadow(5px 6px 7px rgba(0, 0, 0, 0.9));
+}
+
+.bold-shadow {
+  filter: drop-shadow(0 12px 10px #000000);
+}
+
+.drop-shadow {
+  filter: drop-shadow(0 14px 8px #000000);
+  box-shadow: 12px 16px 20px #0f172a;
+}
+
+.blur {
+  filter: blur(3px);
+}
+
+.wave {
+  filter: url("#song");
+}
+
+.mask {
+  clip-path: url("#khuc-mat-na");
+}
+
+.alpha {
+  opacity: 0.4;
+}
+
+@media (max-width: 430px) {
+  body {
+    padding: 14px 8px;
+  }
+
+  .khung-hinh {
+    height: 160px;
+  }
+
+  .thanh-nut button {
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+}

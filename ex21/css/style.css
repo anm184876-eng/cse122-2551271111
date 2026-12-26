@@ -1,0 +1,179 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #ffffff;
+  color: #252525;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+.khung-bai {
+  display: grid;
+  grid-template-columns: 200px 600px 160px;
+  grid-template-rows: 96px 290px;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+  width: 960px;
+  max-width: 100%;
+  margin: 0 auto;
+  border: 1px solid #d6d6d6;
+  background: #ffffff;
+}
+
+.banner {
+  grid-area: banner;
+  width: 960px;
+  max-width: 100%;
+  height: 96px;
+  overflow: hidden;
+  background: #b32828;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: 96px;
+  object-fit: fill;
+}
+
+.menu-doc {
+  grid-area: menu;
+  width: 200px;
+  height: 290px;
+  padding: 14px 10px;
+  background-color: #b52a28;
+  background-image: url("../images/Nen6.GIF");
+  background-repeat: repeat;
+  color: #ffffff;
+}
+
+.menu-doc .logo {
+  height: 112px;
+  text-align: center;
+}
+
+.menu-doc .logo img {
+  width: 96px;
+  height: 96px;
+  border: 0;
+  object-fit: contain;
+}
+
+.menu-doc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-doc li {
+  margin: 0 0 8px;
+}
+
+.menu-doc a {
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.menu-doc a:hover {
+  color: #ffe082;
+  text-decoration: underline;
+}
+
+.noi-dung {
+  grid-area: main;
+  width: 600px;
+  height: 290px;
+  padding: 12px 20px 18px;
+  background: #fffef0;
+  text-align: center;
+}
+
+.noi-dung h1 {
+  height: 32px;
+  margin: 0 0 12px;
+  padding: 7px 10px;
+  background: #ffe082;
+  color: #c62828;
+  font-size: 16px;
+  line-height: 18px;
+  text-align: left;
+}
+
+.duong-dan {
+  display: flex;
+  height: 32px;
+  align-items: center;
+  gap: 8px;
+  margin: 0 12px 10px;
+  padding: 0 10px;
+  border-radius: 6px;
+  background: #fff3a8;
+  color: #5d4b00;
+  font-size: 11px;
+  text-align: left;
+}
+
+.duong-dan a {
+  color: #2f3b45;
+  text-decoration: none;
+}
+
+.duong-dan a:hover {
+  text-decoration: underline;
+}
+
+.thong-bao {
+  margin: 8px 0 18px;
+  font-size: 11px;
+}
+
+.tieu-de-trung-tam {
+  display: grid;
+  justify-items: center;
+  color: #333333;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.tieu-de-trung-tam strong {
+  font-weight: 700;
+}
+
+.quang-cao {
+  grid-area: qc;
+  width: 160px;
+  height: 290px;
+  padding: 16px 15px;
+  background: #ffffff;
+  text-align: center;
+}
+
+.quang-cao img {
+  display: block;
+  max-width: 130px;
+  height: auto;
+  margin: 0 auto 16px;
+  object-fit: contain;
+}
+
+@media (max-width: 959px) {
+  .khung-bai {
+    grid-template-columns: 200px minmax(0, 600px) 160px;
+    grid-template-rows: 96px auto;
+    width: 100%;
+  }
+
+  .banner {
+    width: 100%;
+  }
+
+  .noi-dung {
+    width: 100%;
+  }
+}
