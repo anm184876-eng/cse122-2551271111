@@ -1,0 +1,128 @@
+:root {
+  color-scheme: light;
+  --club-green: #00b45a;
+  --club-green-dark: #00994d;
+  --club-green-light: #e8f7ee;
+  --club-text: #212529;
+}
+
+.club-card {
+  max-width: 720px;
+  overflow: hidden;
+  border-color: #d9dee3;
+  border-radius: 0.5rem;
+  background-color: #fff;
+}
+
+.club-card .card-header.bg-success {
+  padding: 0.5rem 0.875rem;
+  border-bottom: 0;
+  color: #fff;
+  background-color: var(--club-green);
+}
+
+.club-card .card-body {
+  padding: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-label,
+.form-group legend {
+  margin-bottom: 0;
+  color: var(--club-text);
+}
+
+.form-control {
+  width: 100%;
+}
+
+.form-group {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.form-group legend {
+  float: none;
+  width: auto;
+  font-size: inherit;
+}
+
+.skill-option,
+.check-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin: 0;
+}
+
+.skill-option,
+.check-option,
+.btn-solid {
+  cursor: pointer;
+}
+
+.btn-solid {
+  display: inline-block;
+  padding: 0.375rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 0.375rem;
+  font: inherit;
+  line-height: 1.5;
+  text-align: center;
+  vertical-align: middle;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.theme-secondary {
+  color: #343a40;
+  border-color: #dee2e6;
+  background-color: #e9ecef;
+}
+
+.theme-secondary:hover {
+  border-color: #ced4da;
+  background-color: #dee2e6;
+}
+
+.btn-solid.theme-success {
+  color: #fff;
+  border-color: var(--club-green);
+  background-color: var(--club-green);
+}
+
+.btn-solid.theme-success:hover {
+  border-color: var(--club-green-dark);
+  background-color: var(--club-green-dark);
+}
+
+.alert.theme-success {
+  color: #146c43;
+  border: 1px solid #a3d9b1;
+  background-color: var(--club-green-light);
+}
+
+.site-footer {
+  padding: 1.5rem 0 0.5rem;
+  color: #6c757d;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 767.98px) {
+  .club-card .card-body {
+    padding: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-solid {
+    transition: none;
+  }
+}
