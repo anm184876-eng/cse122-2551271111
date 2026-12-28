@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Khám phá các danh lam thắng cảnh nổi tiếng tại Việt Nam.">
+    <title>Danh lam thắng cảnh | Bài 27</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body class="bg-1">
+    <main class="container py-7">
+      <h1 class="text-center fg-danger page-title">Danh lam thắng cảnh</h1>
+
+      <section class="row g-7" aria-label="Danh lam thắng cảnh nổi bật">
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top destination-image"
+              src="images/2-son-doong.jpg"
+              alt="Khung cảnh bên trong hang Sơn Đoòng">
+            <div class="card-body d-flex flex-column">
+              <h2 class="h5 card-title">Hang Sơn Đoòng</h2>
+              <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+              <button
+                class="btn-solid theme-danger mt-auto w-100"
+                type="button"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Hang Sơn Đoòng"
+                data-info="Lịch trình: tour thám hiểm 4 ngày 3 đêm. Giá tour tham khảo: 72.000.000đ/người.">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top destination-image"
+              src="images/5-mekong.jpg"
+              alt="Thuyền trên sông ở vùng Đồng bằng sông Cửu Long">
+            <div class="card-body d-flex flex-column">
+              <h2 class="h5 card-title">Đồng bằng sông Cửu Long</h2>
+              <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+              <button
+                class="btn-solid theme-danger mt-auto w-100"
+                type="button"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Đồng bằng sông Cửu Long"
+                data-info="Lịch trình: tham quan chợ nổi và miệt vườn trong 1 ngày. Giá tour tham khảo: 1.200.000đ/người.">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <div class="sm:col-6 lg:col-4">
+          <article class="card h-100 shadow-sm">
+            <img
+              class="card-img-top destination-image"
+              src="images/6-phong-nha.jpg"
+              alt="Thạch nhũ bên trong Động Phong Nha">
+            <div class="card-body d-flex flex-column">
+              <h2 class="h5 card-title">Động Phong Nha</h2>
+              <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Sơn xanh biếc.</p>
+              <button
+                class="btn-solid theme-danger mt-auto w-100"
+                type="button"
+                data-bs-toggle="dialog"
+                data-bs-target="#md"
+                data-title="Động Phong Nha"
+                data-info="Lịch trình: tham quan động trong nửa ngày. Vé vào cửa tham khảo: 150.000đ/người, chưa gồm thuyền.">
+                Chi tiết
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="accordion theme-primary mt-7 shadow-sm" id="faq" aria-label="Câu hỏi thường gặp">
+        <details class="accordion-item" name="ac" open>
+          <summary class="accordion-header">
+            <span>Kinh nghiệm du lịch</span>
+            <svg class="accordion-icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="m3 6 5 5 5-5"></path>
+            </svg>
+          </summary>
+          <div class="accordion-body">
+            Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.
+          </div>
+        </details>
+        <details class="accordion-item" name="ac">
+          <summary class="accordion-header">
+            <span>Chi phí dự kiến</span>
+            <svg class="accordion-icon" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="m3 6 5 5 5-5"></path>
+            </svg>
+          </summary>
+          <div class="accordion-body">
+            Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.
+          </div>
+        </details>
+      </section>
+
+      <footer class="site-footer text-center">
+        <p class="mb-0">ChimCanhCut - 0868.600.513</p>
+      </footer>
+    </main>
+
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+      <div class="dialog-header">
+        <h2 class="h5 dialog-title" id="mdTitle">Thông tin điểm đến</h2>
+        <button class="btn-close" type="button" aria-label="Đóng" data-bs-dismiss="dialog"></button>
+      </div>
+      <div class="dialog-body" id="mdBody"></div>
+      <div class="dialog-footer">
+        <button class="btn-solid theme-secondary" type="button" data-bs-dismiss="dialog">Đóng</button>
+      </div>
+    </dialog>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module">
+      const dialog = document.querySelector("#md");
+      const dialogTitle = document.querySelector("#mdTitle");
+      const dialogBody = document.querySelector("#mdBody");
+
+      dialog.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && dialog.open) {
+          event.preventDefault();
+          dialog.close();
+        }
+      });
+
+      dialog.addEventListener("show.bs.dialog", (event) => {
+        const trigger = event.relatedTarget;
+        if (!trigger) return;
+
+        dialogTitle.textContent = trigger.dataset.title;
+        dialogBody.textContent = trigger.dataset.info;
+      });
+    </script>
+  </body>
+</html>
